@@ -1,0 +1,14 @@
+class person:
+  def __init__(self, name):
+    self.name = name
+class job:
+  def __init__(self,salary):
+    self.salary = salary
+class Employee(person,job):
+  def __init__(self,name,salary):
+    person.__init__(self,name)
+    job.__init__(self,salary)
+  def printDetails(self):
+    print(f" name:{self.name}  with salary{self.salary}.")
+e1 = Employee("preethi", "646674")
+e1.printDetails()
